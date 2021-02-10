@@ -7,3 +7,4 @@ TODO
 * sort out desired Apache user to run as
 * enable innodb_file_per_table for the database
 * Plackify it
+* do more work to identify modules that can be installed from packages
